@@ -1,0 +1,16 @@
+# Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Результат работы ноутбука
+/dataset.csv
+
+# Локальные настройки
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
